@@ -1,0 +1,140 @@
+/* Configuración General */
+body {
+    background-color: #fbeaef; /* Rosa pastel delicado */
+    color: #4a4a4a; /* Gris oscuro para lectura suave */
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; /* Fuente elegante con serifa */
+    font-weight: 700;
+    color: #d4a5b2; /* Rosa viejo para títulos */
+}
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #fffafa; /* Color base claro */
+    
+    /* ESTO AGREGA LA TEXTURA SOLO AL NOMBRE Y TÍTULO */
+    background-image: radial-gradient(#d4a5b2 0.5px, transparent 0.5px);
+    background-size: 8px 8px; 
+    
+    border-bottom: 1px solid #f2d5dd; /* Línea divisoria fina */
+    margin-bottom: 30px;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header / Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: #fffafa;
+    border-bottom: 1px solid #f2d5dd;
+}
+
+.header-img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+/* Tarjetas y Secciones */
+.profile-card, .skill-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 20px rgba(212, 165, 178, 0.1); /* Sombra suave rosa */
+    border: 1px solid #fce4ec;
+    text-align: center;
+}
+
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #fdf0f4;
+    margin-bottom: 15px;
+}
+
+/* Habilidades */
+.skills {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.icon {
+    width: 50px;
+    margin-bottom: 10px;
+}
+
+/* Contacto y Enlaces */
+.contact {
+    text-align: center;
+    padding: 40px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #d4a5b2;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-bottom: 1px transparent;
+}
+
+.links a:hover {
+    color: #4a4a4a;
+    border-bottom: 1px solid #d4a5b2;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    padding: 40px;
+    color: #b58d97;
+}
+
+/* Animación sutil */
+.fade-in {
+    animation: fadeIn 2s ease-in;
+}
+
+/* Estilo para la imagen de trabajos */
+.trabajo-img {
+    display: block;
+    margin: 20px auto 0; /* Centra la imagen y le da espacio arriba */
+    width: 100%;
+    max-width: 500px;    /* Evita que la foto sea demasiado grande */
+    border-radius: 15px; /* Bordes redondeados delicados */
+    box-shadow: 0 4px 15px rgba(212, 165, 178, 0.1); /* Sombra rosa suave */
+    border: 1px solid #fce4ec; /* Borde muy fino para que se vea caro */
+}
+
+.lista-habilidades {
+    list-style: none; /* Quita los puntos negros feos */
+    padding: 0;
+    margin-top: 20px;
+    color: #b58d97; /* Rosa viejo para que combine */
+    font-style: italic; /* Letra cursiva elegante */
+}
+
+.lista-habilidades li {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #fce4ec; /* Una línea divisoria muy fina */
+    padding-bottom: 5px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
